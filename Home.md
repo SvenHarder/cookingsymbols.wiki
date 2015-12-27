@@ -22,6 +22,7 @@ creates the glossary and index files cookingsymbols.idx and cookingsymbols.glo a
 builds the glossary style file cookingsymbols.gls. 
 * The command  
 `makeindex -s gind.ist -o cookingsymbols.ind cookingsymbols.idx`  
+provides the index style file cookingsymbols.ind. 
 * The command  
 `pdflatex cookingsymbols.dtx`  
 compiles the complete documentation. Rerun this command in order to update the table of contents. 
